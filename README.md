@@ -43,3 +43,6 @@ Page Number: 2 Author: Marcus Chen-Williams (Senior Engineer)
 | `text` | Stores text collected outside HTML tags. |
 
 
+
+## Test Document
+The supplied HTML test document is excluded from the submission due to the file size requirement. Place the original HTML file in the project directory before running the parser.
