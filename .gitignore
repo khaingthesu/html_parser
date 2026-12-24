@@ -1,1 +1,13 @@
 huge_chat_export.html
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

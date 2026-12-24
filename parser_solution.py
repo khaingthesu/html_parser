@@ -59,7 +59,7 @@ with open('huge_chat_export.html', 'r', encoding='utf-8') as file:
             name = name.replace(page, "")
             author = name + separate + rest
 
-            # Print only after the author has been found.
+        
             if page not in result_page:
                 print(f"Page Number: {page} Author: {author}")
                 result_page.append(page)
