@@ -24,3 +24,24 @@ for j in i:
         text += j
 
 text = html.unescape(text).strip()
+
+#find the page number first
+if text.startswith("Page"):
+    page = ""
+    next_page = text[4:].strip()
+    for k in next_page:
+        if k.isdigit():
+            page += k
+        else:
+            break
+
+        page_scan = page == ""
+
+elif page_scan and text:
+    for k in text:
+        if k.isdigit():
+            page += k
+        else:
+            break
+
+        
