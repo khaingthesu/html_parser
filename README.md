@@ -36,12 +36,10 @@ Page Number: 2 Author: Marcus Chen-Williams (Senior Engineer)
 | Variable | Purpose |
 | --- | --- |
 | `page` | Stores the current page number as text. |
-| `result_page` | Stores page numbers already printed. |
+| `result_page` | Stores page numbers already printed in a list. |
 | `page_scan` | Remembers that a page number is expected on the next nonempty line. |
 | `author_scan` | Remembers that an author's name is expected. |
 | `tag` | Tracks whether the current character is inside an HTML tag. |
 | `text` | Stores text collected outside HTML tags. |
 
-## Scope
 
-This script is designed for the supplied export's header format, including nested tags around page numbers and names on a following line. It is not a general HTML parser: the header marker must match the spelling and spacing used in the code, and tags must not span multiple lines. The name cleanup assumes occurrences of the current page number in a name are artifacts.
