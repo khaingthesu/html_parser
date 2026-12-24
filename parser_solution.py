@@ -54,10 +54,7 @@ with open('huge_chat_export.html', 'r', encoding='utf-8') as file:
             text = text.split("Author", 1)[1].strip()
             author_scan = True
 
-        if author_scan and text and page:
-            name, separate, rest = text.partition(" ( ")
-            name = name.replace(page, "")
-            author = name + separate + rest
+   
 
         
             if page not in result_page:
